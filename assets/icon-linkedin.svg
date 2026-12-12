@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="LinkedIn">
+  <style>:root{--bg:#0b0b0c;--line:#232326;--ink:#f4f1ee;--muted:#a29d9a;--accent:#46e0b0;}@media (prefers-color-scheme: light){:root{--bg:#f7f4f1;--line:#e2dcd7;--ink:#17120f;--muted:#6a625e;--accent:#0a7a5f;}}</style>
+  <rect x="0.5" y="0.5" width="43" height="43" rx="12" fill="var(--bg)" stroke="var(--line)"/>
+  <rect x="12" y="12" width="20" height="20" rx="4.5" fill="var(--accent)"/><g transform="translate(16.8,28.5)"><path d="M0.9 0V-5.9H2.2V0ZM1.5 -6.7Q1.2 -6.7 0.9 -6.9Q0.7 -7.2 0.7 -7.6Q0.7 -7.9 0.9 -8.2Q1.2 -8.4 1.5 -8.4Q1.9 -8.4 2.1 -8.2Q2.4 -7.9 2.4 -7.6Q2.4 -7.2 2.1 -6.9Q1.9 -6.7 1.5 -6.7Z M4 0V-5.9H5.2V-5H5.4Q5.6 -5.4 6 -5.7Q6.4 -6 7.3 -6Q7.9 -6 8.5 -5.7Q9 -5.4 9.3 -4.9Q9.6 -4.3 9.6 -3.6V0H8.4V-3.5Q8.4 -4.2 8 -4.6Q7.6 -5 6.9 -5Q6.1 -5 5.7 -4.5Q5.2 -3.9 5.2 -3V0Z" fill="var(--bg)"/></g>
+</svg>
